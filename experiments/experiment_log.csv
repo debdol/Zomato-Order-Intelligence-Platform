@@ -1,0 +1,5 @@
+run_id,model,data_version,params_json,cv_rmse_mean,cv_rmse_std,val_rmse,test_rmse,test_mae,test_r2,notes
+LR_01,LinearRegression,6562cc15e32b27fb224cf0a0f5969257d14c6c5bbd044721afbdfeaa6167a411,{},4.803304423276056,0.22408821857988506,4.783092984142479,,,,Baseline linear model
+XGB_01,XGBoost,6562cc15e32b27fb224cf0a0f5969257d14c6c5bbd044721afbdfeaa6167a411,"{""max_depth"": 6}",5.033586103307578,0.0,5.033586103307578,,,,With early stopping
+RF_01,RandomForest,6562cc15e32b27fb224cf0a0f5969257d14c6c5bbd044721afbdfeaa6167a411,"{""n_estimators"": 200}",5.309016791399448,0.0,5.309016791399448,,,,
+FINAL,XGBoost_Final,6562cc15e32b27fb224cf0a0f5969257d14c6c5bbd044721afbdfeaa6167a411,"{""n_estimators"": 120}",0.0,0.0,5.033586103307578,5.0773880491958705,3.681957164974914,0.8814906766473795,Final chosen model
