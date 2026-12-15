@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+chroma_store/
+logs/
+.git/
+.gitignore
+.ipynb_checkpoints/
+*.ipynb
