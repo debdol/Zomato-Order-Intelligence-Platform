@@ -1,0 +1,10 @@
+[
+  {"question": "Do you deliver to London?", "type": "near_domain"},
+  {"question": "Can I order food to my hotel room in Paris?", "type": "near_domain"},
+  {"question": "Do you have a vegan breakfast menu?", "type": "near_domain"},
+  {"question": "Can I pay with Bitcoin?", "type": "near_domain"},
+  {"question": "What is the capital of France?", "type": "far_domain"},
+  {"question": "Who won the 2022 FIFA World Cup?", "type": "far_domain"},
+  {"question": "How do I change a flat tyre on my car?", "type": "far_domain"},
+  {"question": "What is the boiling point of water in Celsius?", "type": "far_domain"}
+]
